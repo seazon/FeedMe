@@ -16,10 +16,10 @@ This is the documentation of FeedMe.
 
 ## Version & Download:
 - Google Play https://play.google.com/store/apps/details?id=com.seazon.feedme
-  - release: 4.12.10
-  - beta: 4.13.0 (join beta test: https://play.google.com/apps/testing/com.seazon.feedme)
+  - release: 4.13.0
+  - beta: 4.13.1 (join beta test: https://play.google.com/apps/testing/com.seazon.feedme)
 - Github https://github.com/seazon/FeedMe/releases
-  - 4.13.0
+  - 4.13.1
 
 ## Contact:
 - (Recommendation) https://github.com/seazon/FeedMe/issues

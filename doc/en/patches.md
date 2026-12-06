@@ -1,3 +1,13 @@
+# 4.13.1
+###### 2026-12-6
+- [new] Added a minimalist layout. (#281)
+- [optimize] Improved podcast download support. (#174)
+- [optimize] The article list widget now supports opacity settings.
+- [fix] Fixed an issue where read articles remained visible after using “Mark All as Read.” (#209)
+- [fix] Fixed an issue where HTTP images did not display on HTTPS pages. (#288)
+- [fix] Fixed a time parsing error.
+- [other] Other UI optimizations and minor bug fixes.
+
 # 4.13.0
 ###### 2026-11-28
 - [new] Reading review page. (top of sidebar)
