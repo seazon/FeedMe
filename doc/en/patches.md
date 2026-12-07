@@ -1,4 +1,8 @@
-# 4.13.1
+### 4.13.2
+###### 2026-12-7
+- [fix] Fixed the issue where Android 17 cannot access self-built services on the intranet. (#293)
+
+### 4.13.1
 ###### 2026-12-6
 - [new] Added a minimalist layout. (#281)
 - [optimize] Improved podcast download support. (#174)
